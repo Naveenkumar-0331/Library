@@ -1,0 +1,28 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#1F2937"/>
+  <rect x="48" y="42" width="1184" height="636" rx="30" fill="#111827"/>
+  <text x="86" y="92" fill="#E5E7EB" font-family="Courier New" font-size="24" font-weight="700">REST API Overview</text>
+  <rect x="86" y="124" width="324" height="52" rx="14" fill="#064E3B"/>
+  <text x="108" y="157" fill="#D1FAE5" font-family="Courier New" font-size="18">GET /api/books/</text>
+  <rect x="86" y="190" width="486" height="52" rx="14" fill="#064E3B"/>
+  <text x="108" y="223" fill="#D1FAE5" font-family="Courier New" font-size="18">GET /api/books/&lt;id&gt;/related/</text>
+  <rect x="86" y="256" width="420" height="52" rx="14" fill="#7C2D12"/>
+  <text x="108" y="289" fill="#FFEDD5" font-family="Courier New" font-size="18">POST /api/books/upload/</text>
+  <rect x="86" y="322" width="420" height="52" rx="14" fill="#7C2D12"/>
+  <text x="108" y="355" fill="#FFEDD5" font-family="Courier New" font-size="18">POST /api/books/scrape/</text>
+  <rect x="86" y="388" width="390" height="52" rx="14" fill="#7C2D12"/>
+  <text x="108" y="421" fill="#FFEDD5" font-family="Courier New" font-size="18">POST /api/books/ask/</text>
+  <rect x="620" y="124" width="550" height="488" rx="24" fill="#0F172A"/>
+  <text x="652" y="164" fill="#F9FAFB" font-family="Courier New" font-size="19">Pipeline highlights</text>
+  <text x="652" y="214" fill="#CBD5E1" font-family="Courier New" font-size="16">1. Selenium scraper collects book metadata</text>
+  <text x="652" y="248" fill="#CBD5E1" font-family="Courier New" font-size="16">2. Django persists books and chunk records</text>
+  <text x="652" y="282" fill="#CBD5E1" font-family="Courier New" font-size="16">3. LM Studio generates insights and answers</text>
+  <text x="652" y="316" fill="#CBD5E1" font-family="Courier New" font-size="16">4. FAISS / vector search retrieves relevant chunks</text>
+  <text x="652" y="350" fill="#CBD5E1" font-family="Courier New" font-size="16">5. Response returns citations with scores</text>
+  <rect x="652" y="396" width="486" height="184" rx="18" fill="#111827"/>
+  <text x="680" y="434" fill="#A7F3D0" font-family="Courier New" font-size="15">{</text>
+  <text x="700" y="434" fill="#A7F3D0" font-family="Courier New" font-size="15">"question": "Which book feels hopeful?",</text>
+  <text x="700" y="464" fill="#A7F3D0" font-family="Courier New" font-size="15">"answer": "The Midnight Library [1]",</text>
+  <text x="700" y="494" fill="#A7F3D0" font-family="Courier New" font-size="15">"sources": [{"title": "The Midnight Library"}]</text>
+  <text x="680" y="524" fill="#A7F3D0" font-family="Courier New" font-size="15">}</text>
+</svg>

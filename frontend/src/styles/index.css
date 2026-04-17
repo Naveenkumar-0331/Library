@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-textMain font-body antialiased selection:bg-primary/30 selection:text-primaryGlow;
+    margin: 0;
+    min-width: 320px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.glass-panel {
+  @apply bg-surface/40 backdrop-blur-xl border border-glassBorder shadow-glassItem rounded-3xl transition-all duration-300;
+}
+
+.glass-panel:hover {
+  @apply border-white/20 bg-surface/50 shadow-glow;
+}
+
+.neon-btn {
+  @apply relative overflow-hidden rounded-full px-6 py-3 font-semibold text-white transition-all 
+         bg-[linear-gradient(110deg,#3b82f6,45%,#60a5fa,55%,#3b82f6)] bg-[length:200%_100%]
+         hover:shadow-glow hover:bg-[position:-100%_0] active:scale-95 disabled:opacity-50 disabled:active:scale-100;
+}

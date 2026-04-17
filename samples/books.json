@@ -1,0 +1,58 @@
+[
+  {
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "rating": 4.1,
+    "review_count": 592314,
+    "book_url": "https://www.goodreads.com/book/show/52578297-the-midnight-library",
+    "description": "Between life and death there is a library, and within that library the shelves go on forever. Nora Seed gets the chance to undo regrets, explore alternate versions of her life, and discover whether perfection is worth chasing. The novel blends speculative fiction with introspective emotional drama and a hopeful, humane tone.",
+    "reviews_text": "Readers often describe it as comforting, reflective, and emotionally accessible, with strong themes around mental health, second chances, and gratitude.",
+    "source_site": "sample-seed",
+    "metadata": {
+      "category": "Speculative fiction",
+      "audience": "Adult"
+    }
+  },
+  {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "rating": 4.5,
+    "review_count": 731299,
+    "book_url": "https://www.goodreads.com/book/show/54493401-project-hail-mary",
+    "description": "A lone astronaut wakes up in space with no memory of his mission, only to realize he may be humanity's last chance. The story combines hard science problem-solving, humor, suspense, and an unusual interstellar friendship. It is a fast-moving science fiction survival story built around discovery, engineering, and trust.",
+    "reviews_text": "Reviews praise the inventive pacing, accessible science explanations, and the emotional payoff of the central partnership.",
+    "source_site": "sample-seed",
+    "metadata": {
+      "category": "Science fiction",
+      "audience": "Adult"
+    }
+  },
+  {
+    "title": "Pachinko",
+    "author": "Min Jin Lee",
+    "rating": 4.3,
+    "review_count": 329185,
+    "book_url": "https://www.goodreads.com/book/show/34051011-pachinko",
+    "description": "Following multiple generations of a Korean family living in Japan, Pachinko explores migration, dignity, prejudice, sacrifice, and survival across decades of social upheaval. The novel is sweeping yet intimate, combining historical context with deeply personal character arcs.",
+    "reviews_text": "Readers highlight the layered family dynamics, rich historical backdrop, and the novel's compassionate but unsentimental storytelling.",
+    "source_site": "sample-seed",
+    "metadata": {
+      "category": "Historical fiction",
+      "audience": "Adult"
+    }
+  },
+  {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "rating": 4.5,
+    "review_count": 1592163,
+    "book_url": "https://www.goodreads.com/book/show/35133922-educated",
+    "description": "This memoir follows Tara Westover's journey from an isolated survivalist upbringing in rural Idaho to eventually earning a PhD from Cambridge. The book examines education, identity, family loyalty, trauma, and self-invention with stark honesty and urgency.",
+    "reviews_text": "Reviewers frequently call it gripping, unsettling, and inspiring, especially for the way it balances resilience with emotional complexity.",
+    "source_site": "sample-seed",
+    "metadata": {
+      "category": "Memoir",
+      "audience": "Adult"
+    }
+  }
+]

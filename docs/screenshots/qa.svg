@@ -1,0 +1,34 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F6EFE2"/>
+  <rect x="40" y="40" width="474" height="640" rx="30" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="548" y="40" width="692" height="640" rx="30" fill="url(#paint0_linear)"/>
+  <text x="76" y="88" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="4">RETRIEVAL Q&amp;A</text>
+  <text x="76" y="134" fill="#1F2937" font-family="Arial" font-size="34" font-weight="700">Ask grounded questions</text>
+  <text x="76" y="174" fill="#1F2937" font-family="Arial" font-size="34" font-weight="700">about your books</text>
+  <rect x="76" y="224" width="402" height="54" rx="18" fill="#F6EFE2"/>
+  <rect x="76" y="298" width="402" height="164" rx="24" fill="#F6EFE2"/>
+  <rect x="76" y="492" width="248" height="54" rx="27" fill="#1F2937"/>
+  <text x="132" y="526" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">Ask the RAG engine</text>
+  <text x="588" y="88" fill="#4A6B57" font-family="Arial" font-size="12" letter-spacing="4">ANSWER</text>
+  <text x="588" y="130" fill="#1F2937" font-family="Arial" font-size="32" font-weight="700">Citation-backed response</text>
+  <rect x="588" y="162" width="150" height="36" rx="18" fill="#4A6B57" fill-opacity="0.12"/>
+  <text x="620" y="184" fill="#4A6B57" font-family="Arial" font-size="12" font-weight="700">4 chunks used</text>
+  <rect x="588" y="224" width="612" height="184" rx="24" fill="#FFFFFF"/>
+  <text x="616" y="260" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="3">MODEL ANSWER</text>
+  <text x="616" y="300" fill="#374151" font-family="Arial" font-size="16">Project Hail Mary looks like the strongest fit [1][2].</text>
+  <text x="616" y="326" fill="#374151" font-family="Arial" font-size="16">Its retrieved chunks emphasize scientific problem-solving,</text>
+  <text x="616" y="352" fill="#374151" font-family="Arial" font-size="16">humor, and a hopeful emotional payoff, which aligns well</text>
+  <text x="616" y="378" fill="#374151" font-family="Arial" font-size="16">with readers who want introspection without losing momentum.</text>
+  <rect x="588" y="438" width="612" height="196" rx="24" fill="#FFFFFF"/>
+  <text x="616" y="474" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="3">SOURCES</text>
+  <rect x="616" y="500" width="556" height="52" rx="18" fill="#F6EFE2"/>
+  <rect x="616" y="564" width="556" height="52" rx="18" fill="#F6EFE2"/>
+  <text x="642" y="532" fill="#1F2937" font-family="Arial" font-size="16" font-weight="700">[1] Project Hail Mary • Chunk 0</text>
+  <text x="642" y="596" fill="#1F2937" font-family="Arial" font-size="16" font-weight="700">[2] Project Hail Mary • Chunk 1</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="548" y1="40" x2="1240" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6EFE2" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+</svg>

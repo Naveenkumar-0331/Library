@@ -1,0 +1,50 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F6EFE2"/>
+  <rect x="40" y="38" width="770" height="642" rx="32" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="844" y="38" width="396" height="284" rx="30" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="844" y="348" width="396" height="332" rx="30" fill="url(#paint0_linear)"/>
+  <text x="78" y="90" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="4">BOOK DETAIL</text>
+  <text x="78" y="140" fill="#1F2937" font-family="Arial" font-size="38" font-weight="700">Project Hail Mary</text>
+  <text x="78" y="172" fill="#6B7280" font-family="Arial" font-size="18">Andy Weir</text>
+  <rect x="78" y="208" width="188" height="96" rx="22" fill="#F6EFE2"/>
+  <rect x="288" y="208" width="188" height="96" rx="22" fill="#F6EFE2"/>
+  <rect x="498" y="208" width="188" height="96" rx="22" fill="#F6EFE2"/>
+  <text x="98" y="240" fill="#6B7280" font-family="Arial" font-size="12" letter-spacing="2">RATING</text>
+  <text x="98" y="284" fill="#1F2937" font-family="Arial" font-size="34" font-weight="700">4.5</text>
+  <text x="308" y="240" fill="#6B7280" font-family="Arial" font-size="12" letter-spacing="2">REVIEWS</text>
+  <text x="308" y="284" fill="#1F2937" font-family="Arial" font-size="34" font-weight="700">731k</text>
+  <text x="518" y="240" fill="#6B7280" font-family="Arial" font-size="12" letter-spacing="2">SOURCE</text>
+  <text x="518" y="284" fill="#1F2937" font-family="Arial" font-size="20" font-weight="700">sample-seed</text>
+  <rect x="78" y="336" width="654" height="130" rx="24" fill="#F9FAFB"/>
+  <text x="98" y="374" fill="#1F2937" font-family="Arial" font-size="24" font-weight="700">Description</text>
+  <text x="98" y="410" fill="#4B5563" font-family="Arial" font-size="15">A lone astronaut wakes up in space with no memory of his mission,</text>
+  <text x="98" y="434" fill="#4B5563" font-family="Arial" font-size="15">then realizes he may be humanity's last chance. The story blends</text>
+  <text x="98" y="458" fill="#4B5563" font-family="Arial" font-size="15">science, suspense, and an unusual interstellar friendship.</text>
+  <rect x="78" y="494" width="317" height="154" rx="22" fill="#FFFFFF"/>
+  <rect x="415" y="494" width="317" height="154" rx="22" fill="#FFFFFF"/>
+  <text x="102" y="528" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="3">SUMMARY</text>
+  <text x="102" y="564" fill="#374151" font-family="Arial" font-size="16">Fast, witty hard sci-fi about solving</text>
+  <text x="102" y="588" fill="#374151" font-family="Arial" font-size="16">planet-scale problems through</text>
+  <text x="102" y="612" fill="#374151" font-family="Arial" font-size="16">engineering and trust.</text>
+  <text x="439" y="528" fill="#CA5B2E" font-family="Arial" font-size="12" letter-spacing="3">RECOMMENDATION LOGIC</text>
+  <text x="439" y="564" fill="#374151" font-family="Arial" font-size="16">If you like survival sci-fi with</text>
+  <text x="439" y="588" fill="#374151" font-family="Arial" font-size="16">warm character chemistry, this</text>
+  <text x="439" y="612" fill="#374151" font-family="Arial" font-size="16">should be a strong fit.</text>
+  <text x="878" y="86" fill="#1F2937" font-family="Arial" font-size="28" font-weight="700">Related books</text>
+  <rect x="876" y="116" width="332" height="74" rx="22" fill="#F6EFE2"/>
+  <rect x="876" y="204" width="332" height="74" rx="22" fill="#F6EFE2"/>
+  <text x="900" y="156" fill="#1F2937" font-family="Arial" font-size="22" font-weight="700">The Martian</text>
+  <text x="900" y="244" fill="#1F2937" font-family="Arial" font-size="22" font-weight="700">Sea of Tranquility</text>
+  <text x="878" y="396" fill="#FFFFFF" font-family="Arial" font-size="28" font-weight="700">Chunk preview</text>
+  <rect x="876" y="434" width="332" height="92" rx="20" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="876" y="542" width="332" height="92" rx="20" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="900" y="470" fill="#FFFFFF" font-family="Arial" font-size="13" letter-spacing="3">CHUNK 0</text>
+  <text x="900" y="496" fill="#FFFFFF" font-family="Arial" font-size="14">Title, author, description, and metadata</text>
+  <text x="900" y="516" fill="#FFFFFF" font-family="Arial" font-size="14">are indexed for retrieval.</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="844" y1="348" x2="1240" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A6B57"/>
+      <stop offset="1" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+</svg>
